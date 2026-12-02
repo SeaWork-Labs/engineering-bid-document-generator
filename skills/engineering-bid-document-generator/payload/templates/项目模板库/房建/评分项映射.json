@@ -1,0 +1,15 @@
+{
+ "schema": "type_template/1",
+ "type": "房建",
+ "chapters": [
+  {"title": "施工组织总体设想", "maps_to": ["施工组织整体方案", "总体施工部署"], "weight_hint": "高"},
+  {"title": "施工部署与总平面布置", "maps_to": ["施工总平面布置", "施工部署"], "weight_hint": "高"},
+  {"title": "施工进度计划与工期保证措施", "maps_to": ["施工进度计划", "工期保证措施"], "weight_hint": "高"},
+  {"title": "地基基础与主体结构施工方案", "maps_to": ["主要分部分项施工方案", "主体结构施工"], "weight_hint": "高"},
+  {"title": "垂直运输与脚手架工程", "maps_to": ["垂直运输方案", "脚手架工程"], "weight_hint": "中"},
+  {"title": "质量保证体系与措施", "maps_to": ["质量保证体系", "质量保证措施"], "weight_hint": "高"},
+  {"title": "安全生产与文明施工", "maps_to": ["安全文明施工", "安全生产保证措施"], "weight_hint": "高"},
+  {"title": "工程重点难点分析与对策", "maps_to": ["重点难点分析", "针对性措施"], "weight_hint": "中"},
+  {"title": "项目管理机构与资源配置", "maps_to": ["项目管理机构", "资源配置"], "weight_hint": "中"}
+ ]
+}

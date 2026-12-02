@@ -1,0 +1,15 @@
+{
+ "schema": "type_template/1",
+ "type": "旧改",
+ "chapters": [
+  {"title": "施工组织总体设想", "maps_to": ["施工组织整体方案", "改造实施方案"], "weight_hint": "高"},
+  {"title": "既有建筑结构鉴定与加固", "maps_to": ["结构鉴定与加固", "加固施工方案"], "weight_hint": "高"},
+  {"title": "现状测绘与偏差处理", "maps_to": ["现场实测实量", "现状复核"], "weight_hint": "高"},
+  {"title": "既有管线迁改与临时设施接驳", "maps_to": ["管线迁改", "临时设施布置"], "weight_hint": "中"},
+  {"title": "不停课 / 不停业施工组织", "maps_to": ["不停课施工措施", "施工组织措施"], "weight_hint": "高"},
+  {"title": "临时安置与扰民控制", "maps_to": ["临时安置方案", "扰民控制"], "weight_hint": "中"},
+  {"title": "质量保证体系与措施", "maps_to": ["质量保证体系", "加固质量"], "weight_hint": "高"},
+  {"title": "安全生产与文明施工", "maps_to": ["安全文明施工", "安全生产措施"], "weight_hint": "高"},
+  {"title": "项目管理机构与资源配置", "maps_to": ["项目管理机构", "资源配置"], "weight_hint": "中"}
+ ]
+}

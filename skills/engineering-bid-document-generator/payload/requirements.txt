@@ -1,0 +1,8 @@
+# 工程标书生成器 - 运行时依赖
+python-docx>=0.8.11
+python-pptx>=0.6.18
+lxml>=4.9.0
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+matplotlib>=3.7.0   # 工程图表/甘特图；缺失时仅图表 Stage 跳过，不影响主文档
+Pillow>=9.0.0       # 施工总平面布置图（site_plan.py）；缺失时附表三出图会抛错，故必须显式声明
